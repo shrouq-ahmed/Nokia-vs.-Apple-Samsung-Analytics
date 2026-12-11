@@ -29,3 +29,10 @@ Power BI, Python, SQL
 - **The stock fell first:** the share price dropped from $38.39 (end 2007) to $15.60 (end 2008) while market share was at its highest, so the market priced in the risk before it showed up in sales.
 - **Profit was squeezed before sales:** operating profit fell from €7,985M (2007) to €4,966M (2008) and €1,197M (2009), while net sales stayed near €50B through 2008.
 - **Losses and collapse:** operating loss of €1,073M in 2011 and €2,303M in 2012, with net sales down from €42.4B (2010) to €30.2B (2012).
+
+
+## Project Infographic
+
+![Nokia project infographic](Nokia_Infographic.jpg)
+
+A one-page visual summary of the project: the business problem, the key findings, how the analysis was built, the technology stack, the development timeline and the turning points.
